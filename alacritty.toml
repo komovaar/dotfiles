@@ -1,0 +1,13 @@
+[window]
+decorations = "Full"
+decorations_theme_variant = "Dark"
+
+[selection]
+save_to_clipboard = true
+
+[bell]
+duration = 0
+
+[terminal.shell]
+program = "sh"
+args = ["-c", "tmux attach || tmux new-session"]
